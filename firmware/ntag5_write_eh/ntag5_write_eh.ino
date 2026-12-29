@@ -8,8 +8,7 @@
    Created On    : [12-10-2026]
    Description   : Enables energy harvesting at 3 V on the NXP NTAG 5 link
                    (NTP53321) over I2C.
-   Comment       : - WARNING: writes at startup without asking. The "type y"
-                     confirmation in setup() is commented out
+   Comment       : - Asks before writing: type y to write, n to cancel
                    - Power-cycle the card afterwards: the new setting is
                      loaded at power-on
                    - Keep phones and NFC readers away from the antenna
@@ -64,7 +63,7 @@ const uint16_t I2C_ADDR_BLOCK  = 0x103E;
 // const uint8_t NEW_EH_CONFIG = 0x65; //failed 9.0mA
 // const uint8_t NEW_EH_CONFIG = 0x55; //failed 6.5mA
 // const uint8_t NEW_EH_CONFIG = 0x45; //failed 4.0mA
-const uint8_t NEW_EH_CONFIG = 0x35; //passed 0.6mA
+const uint8_t NEW_EH_CONFIG = 0x35; //passed 2.7mA
 
 bool readBlock(uint16_t addr, uint8_t *buf) {
   Wire.beginTransmission(NTAG_ADDR);
@@ -127,17 +126,17 @@ void setup() {
 
   Serial.print(F("Type y and press Enter to write byte 0 = 0x"));
   Serial.println(NEW_EH_CONFIG, HEX);
-  // while (true) {
-  //   if (Serial.available()) {
-  //     char c = Serial.read();
-  //     if (c == 'y' || c == 'Y') break;
-  //     if (c == 'n' || c == 'N') {
-  //       Serial.println(F("Cancelled. Nothing written."));
-  //       return;
-  //     }
-  //   }
-  //   delay(10);
-  // }
+  while (true) {
+    if (Serial.available()) {
+      char c = Serial.read();
+      if (c == 'y' || c == 'Y') break;
+      if (c == 'n' || c == 'N') {
+        Serial.println(F("Cancelled. Nothing written."));
+        return;
+      }
+    }
+    delay(10);
+  }
 
   block[0] = NEW_EH_CONFIG;  // bytes 1-3 are written back unchanged
   if (!writeBlock(EH_CONFIG_BLOCK, block)) {

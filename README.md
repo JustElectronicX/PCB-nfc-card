@@ -4,7 +4,7 @@ A credit-card sized (85.6 × 54 mm) PCB business card with an **NFC tag** built 
 NXP **NTAG 5 link (NTP53321)**, an on-board **NFC antenna coil**, a QR code, and a back side
 full of handy **electronics reference tables**. Designed in **KiCad 10**.
 
-**<img src="docs/images/icons/world.svg" width="18" height="18" align="center" alt=""> Website:** https://dhaivatjoshi.github.io/PCB-nfc-card/
+**<img src="docs/images/icons/world.svg" width="18" height="18" align="center" alt=""> Website:** https://justelectronicx.github.io/PCB-nfc-card/
 
 <p align="center">
   <img src="docs/images/card-flip.gif" alt="NFC Card Lite 3D flip animation" width="720">
@@ -99,7 +99,7 @@ This card was inspired by these PCB business card projects – thank you for sha
 
 ### Useful documents & tools
 - [NXP NTP53x2 (NTAG 5 link) datasheet](https://www.nxp.com/docs/en/data-sheet/NTP53x2.pdf)
-- [NXP AN11276 – NTAG antenna design guide](https://www.nxp.com/docs/en/application-note/AN11276.pdf)
+- [NXP AN12380 – NTAG 5 antenna design guide](https://www.nxp.com/docs/en/application-note/AN12380.pdf)
 - [Planar coil inductance calculator – Circuits.dk](https://www.circuits.dk/calculator_planar_coil_inductor.htm)
 - [Interactive HTML BOM plugin for KiCad](https://github.com/openscopeproject/InteractiveHtmlBom)
 - [Tabler Icons](https://tabler.io/icons) – icons used in this README (MIT license)
