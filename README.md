@@ -86,6 +86,15 @@ The resistors R2–R11, the test pads and the mounting holes are reference footp
 - All components are on the **bottom** side
 - Generate Gerbers, drill files, BOM and pick-and-place from KiCad (**File → Fabrication Outputs**)
 
+## <img src="docs/images/icons/heart-handshake.svg" width="24" height="24" align="center" alt=""> Sponsor
+
+This project is sponsored by **[PCBWay](https://pcbway.com/g/NxIZvS)**. Thank you for the support and the quick delivery!
+
+New to PCBWay? Sign up with my referral link and get **$5 of New User Free Credit**:
+**https://pcbway.com/g/NxIZvS**
+
+<sub>This is a referral link: I may receive a coupon or a commission when you order through it.</sub>
+
 ## <img src="docs/images/icons/bulb.svg" width="24" height="24" align="center" alt=""> Inspiration & References
 
 This card was inspired by these PCB business card projects – thank you for sharing your work:
