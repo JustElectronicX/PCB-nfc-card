@@ -104,7 +104,7 @@ This card was inspired by these PCB business card projects – thank you for sha
 - **Scott Atkins** – PCB Card
   GitHub: [kins-dev/PCB-Card](https://github.com/kins-dev/PCB-Card)
 - **Marcus Lechner** – Lechnology PCBA Business Card
-  <!-- TODO: add the GitHub link of the PCBA_Business_Card repo here -->
+  GitHub: [marcuslechner/PCBA_Business_Card](https://github.com/marcuslechner/PCBA_Business_Card)
 
 ### Useful documents & tools
 - [NXP NTP53x2 (NTAG 5 link) datasheet](https://www.nxp.com/docs/en/data-sheet/NTP53x2.pdf)
