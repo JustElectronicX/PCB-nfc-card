@@ -8,6 +8,11 @@
 		(title "Nfc-Business-Card-Lite")
 		(date "2026-08-21")
 		(rev "1.0")
+		(company "JustElectronicX")
+		(comment 1 "NTAG 5 link (NTP53321) with PCB antenna and energy harvesting")
+		(comment 2 "Designed by: Dhaivat Joshi")
+		(comment 3 "github.com/Dhaivatjoshi/PCB-nfc-card")
+		(comment 4 "License: CC BY-NC-SA 4.0 - Non-commercial use only, not for sale")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
