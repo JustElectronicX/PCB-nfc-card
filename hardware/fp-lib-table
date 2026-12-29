@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "AWG_Guage") (type "KiCad") (uri "${KIPRJMOD}/lib/AWG_Guage.pretty") (options "") (descr "Wire gauge reference holes"))
+	(lib (name "NTP53321G0JTTZ") (type "KiCad") (uri "${KIPRJMOD}/lib/NTP53321G0JTTZ.pretty") (options "") (descr "TSSOP-16 for NTP53321"))
+)

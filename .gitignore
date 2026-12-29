@@ -1,0 +1,31 @@
+# KiCad temporary / personal files
+*.kicad_prl
+*-backups/
+.history/
+_autosave-*
+~*.lck
+*.bak
+*-bak
+*.tmp
+fp-info-cache
+*.kicad_sch-bak
+*.kicad_pcb-bak
+\#auto_saved_files#
+
+# Generated outputs (publish them as a GitHub Release instead)
+production/
+Output/
+*.zip
+*.7z
+*.net
+*.dsn
+*.ses
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# Local helper scripts (not published)
+tools/
